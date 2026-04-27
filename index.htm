@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cocteles cuatro mosqueteros</title>
+    
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+   
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="p-4 md:p-8">
+
+   
+    <header class="max-w-6xl mx-auto text-center mb-12">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-4 gradient-text">Cocteles cuatro mosqueteros
+        </h1>
+        <p class="text-gray-400 text-lg">Las mejores recetas del mundo en un solo lugar.</p>
+    </header>
+
+    <div class="max-w-2xl mx-auto mb-12 relative">
+        <input type="text" id="searchInput" placeholder="Busca un cóctel (ej: Margarita)..." 
+            class="w-full p-4 pl-6 rounded-full bg-slate-800 border border-slate-700 focus:outline-none focus:ring-2 focus:ring-rose-500 text-white text-lg shadow-2xl">
+        <button id="searchBtn" class="absolute right-2 top-2 bottom-2 bg-rose-600 hover:bg-rose-500 px-6 rounded-full transition-colors font-bold">
+            Buscar
+        </button>
+    </div>
+
+    
+    <div class="max-w-6xl mx-auto mb-16">
+        <div class="flex justify-between items-center mb-8">
+            <h2 class="text-3xl font-bold border-l-4 border-rose-500 pl-4">Te recomendamos estos 10</h2>
+            <button id="refreshTopBtn" class="text-rose-400 hover:text-rose-300 font-semibold transition">Refrescar Lista</button>
+        </div>
+        <div id="top10Grid" class="grid grid-cols-2 md:grid-cols-5 gap-4">
+        
+        </div>
+    </div>
+
+    <main class="max-w-6xl mx-auto">
+        <h2 id="searchTitle" class="text-3xl font-bold mb-8 hidden">Resultados de búsqueda</h2>
+        <div id="resultsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        </div>
+    </main>
+
+    <!-- Modal para Detalles -->
+    <div id="modal" class="fixed inset-0 bg-black/80 hidden z-50 flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-slate-900 w-full max-w-4xl max-h-[90vh] rounded-3xl overflow-y-auto relative border border-slate-700">
+            <button id="closeModalBtn" class="absolute top-4 right-6 text-3xl text-gray-400 hover:text-white">&times;</button>
+            <div id="modalContent" class="p-8">
+               
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center mt-20 pb-10 text-gray-500">
+        <p>Los cuatro mosqueteros</p>
+    </footer>
+
+   
+    <script src="script.js"></script>
+</body>
+</html>
